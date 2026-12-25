@@ -3,80 +3,91 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/images/Seal.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="/style/style.css" />
     <title>Anime</title>
   </head>
   <body>
-    <section>
-      <h1>Popular Anime</h1>
-      <p>Well-known anime series to explore.</p>
-      <h2>Naruto</h2>
-      <img src="/images/naruto-team-7.png" alt="naruto team 7" width="560" />
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/-G9BqkgZXRA?si=ivIP2AQ39X9k0PLL"
-        title="YouTube video player"
-        frameborder="0"
-        allow="
-          accelerometer;
-          autoplay;
-          clipboard-write;
-          encrypted-media;
-          gyroscope;
-          picture-in-picture;
-          web-share;
-        "
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      ></iframe>
+    <header>
+      <nav class="navigation">
+        <a href="/index.html">Home</a>
+        <a href="/pages/popularanime.html">Popular Anime</a>
+        <a href="/pages/feedback.html">Feedback</a>
+      </nav>
+    </header>
+    <section class="page">
+      <h1 class="title">Popular Anime</h1>
+      <p class="description">Well-known anime series to explore.</p>
+      <div class="anime-card">
+        <h2>Naruto</h2>
+        <img src="/images/naruto-team-7.png" alt="naruto team 7" width="560" />
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/-G9BqkgZXRA?si=ivIP2AQ39X9k0PLL"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
 
-      <h2>Attack on Titan</h2>
-      <img
-        src="/images/attack-on-titan.jpg"
-        alt="Attack on titan"
-        width="560"
-        height="315"
-      />
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/LV-nazLVmgo?si=d7YXrOJ3I6zdK960"
-        title="YouTube video player"
-        frameborder="0"
-        allow="
-          accelerometer;
-          autoplay;
-          clipboard-write;
-          encrypted-media;
-          gyroscope;
-          picture-in-picture;
-          web-share;
-        "
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      ></iframe>
-      <h2>Demon Slayer: Kimetsu No Yaiba</h2>
-      <img src="/images/demon-slayer.jpg" alt="demon-slayer" width="560" />
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/VQGCKyvzIM4?si=HQHfyARTHCvQ6x5V"
-        title="YouTube video player"
-        frameborder="0"
-        allow="
-          accelerometer;
-          autoplay;
-          clipboard-write;
-          encrypted-media;
-          gyroscope;
-          picture-in-picture;
-          web-share;
-        "
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      ></iframe>
+        <h2>Attack on Titan</h2>
+        <img
+          src="/images/attack-on-titan.jpg"
+          alt="Attack on titan"
+          width="560"
+          height="315"
+        />
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/LV-nazLVmgo?si=d7YXrOJ3I6zdK960"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <h2>Demon Slayer: Kimetsu No Yaiba</h2>
+        <img src="/images/demon-slayer.jpg" alt="demon-slayer" width="560" />
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/VQGCKyvzIM4?si=HQHfyARTHCvQ6x5V"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
       <h2>Anime Ratings</h2>
-      <table border="1">
+      <table border="1" class="anime-table">
         <thead>
           <tr>
             <th>Anime</th>
@@ -109,7 +120,7 @@
       </table>
 
       <h2>More Recommendation</h2>
-      <ol>
+      <ol class="recommendations">
         <li>Bleach</li>
         <li>Fullmetal Alchemist:Brotherhood</li>
         <li>Solo Leveling</li>
